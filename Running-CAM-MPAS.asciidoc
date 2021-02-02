@@ -72,7 +72,7 @@ git checkout cam_development
 ./manage_externals/checkout_externals
 
 Create a new FKESSLER Case
-./cime/scripts/create_newcase --compset FKESSLER --res mpasa120_mpasa120 --pecount 36x1 --run-unsupported --input-dir /glade/p/cesmdata/inputdata --project NMMM0013 --case /glade/scratch/duda/FKESSLER
+./cime/scripts/create_newcase --compset FKESSLER --res mpasa120_mpasa120 --pecount 36x1 --run-unsupported --input-dir /glade/p/cesmdata/inputdata --project NMMM0013 --case YOUR_DIRECTORY/FKESSLER
 
 (Of course replace NMMM0013 with your account key.)
 
@@ -113,7 +113,7 @@ git checkout cam_development
 ./manage_externals/checkout_externals
 
 Create a new FHS94 Case
-./cime/scripts/create_newcase --compset FHS94 --run-unsupported --input-dir /glade/p/cesmdata/inputdata --project NMMM0013 --res mpasa480_mpasa480 --pecount 36x1 --case /glade/scratch/mcurry/fhs94
+./cime/scripts/create_newcase --compset FHS94 --run-unsupported --input-dir /glade/p/cesmdata/inputdata --project NMMM0013 --res mpasa480_mpasa480 --pecount 36x1 --case YOUR_DIRECTORY/fhs94
 
 
 (Of course replace NMMM0013 with your account key.)
@@ -133,8 +133,8 @@ Run ./case.setup and alter user_nl_cam
 
 Set the following values in user_nl_cam:
 
-ncdata = ‘/glade/work/mcurry/meshes/cam-mpas/mpasa480_L32_notopo_grid_c201216.nc’
-mpas_block_decomp_file_prefix = ‘/glade/work/mcurry/meshes/cam-mpas/mpasa480.graph.info.part’
+ncdata = '/glade/work/mcurry/meshes/cam-mpas/mpasa480_L32_notopo_grid_c201216.nc'
+mpas_block_decomp_file_prefix = '/glade/work/mcurry/meshes/cam-mpas/mpasa480.graph.info.part'
 mpas_len_disp = 480000
 mpas_dt = 2880
 
